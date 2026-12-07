@@ -1,41 +1,61 @@
-Wine Quality Prediction Using Machine Learning
+# Wine Classification Using Machine Learning
 
-1. Introduction
+## Project Description
+This project focuses on Wine Classification using Machine Learning techniques. A Random Forest Classifier is used to classify wine samples based on their chemical properties.
 
-Wine Quality Prediction is a Machine Learning project used to predict wine quality based on its chemical properties.
+The project uses a trained machine learning model and StandardScaler to preprocess input data before making predictions.
 
-2. Objective
-
-The main objective is to develop a machine learning model that predicts wine quality accurately.
-
-3. Technologies Used
-
+## Technologies Used
 - Python
 - Machine Learning
-- Pandas
-- NumPy
+- Random Forest Classifier
 - Scikit-learn
+- NumPy
 - Streamlit
 
-4. Algorithm Used
+## Project Files
+- `New_RFmodel.pkl` – Trained Random Forest Classification Model.
+- `New_scaler.pkl` – StandardScaler used for feature scaling.
+- `requirements.txt` – Required Python libraries.
+- `README.md` – Project documentation.
 
-Random Forest Classifier.
+## Input Features
+The model uses 11 input features:
+1. Fixed Acidity
+2. Volatile Acidity
+3. Citric Acid
+4. Residual Sugar
+5. Chlorides
+6. Free Sulfur Dioxide
+7. Total Sulfur Dioxide
+8. Density
+9. pH
+10. Sulphates
+11. Alcohol
 
-5. Project Files
+## Machine Learning Algorithm
+Random Forest Classifier is used to perform wine classification.
 
-- app.py
-- New_RFmodel.pkl
-- New_scaler.pkl
-- requirements.txt
+StandardScaler is applied to scale the input features before passing them to the trained model.
 
-6. Working Process
+## Installation
 
-1. Collect wine chemical properties.
-2. Preprocess the input data.
-3. Apply the trained machine learning model.
-4. Predict wine quality.
-5. Display the prediction result.
+Install the required libraries:
 
-7. Conclusion
+```bash
+pip install -r requirements.txt
+```
 
-This project demonstrates how machine learning can be used to predict wine quality based on input features.
+## How to Run
+
+Run the Streamlit application:
+
+```bash
+streamlit run app.py
+```
+
+## Model Files
+The trained model and scaler are stored in Pickle format and loaded into the application for prediction.
+
+## Conclusion
+This project demonstrates the application of Machine Learning for wine classification using chemical properties and the Random Forest algorithm.
